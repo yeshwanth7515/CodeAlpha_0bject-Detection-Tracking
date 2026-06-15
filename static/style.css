@@ -1,0 +1,14 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: blue;
+}
+
+img {
+    width: 80%;
+    border: 3px solid black;
+}
